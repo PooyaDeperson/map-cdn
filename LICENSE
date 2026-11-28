@@ -1,0 +1,15 @@
+via discover repository and original-assets rights notice
+
+Copyright (c) Pooya Moradi Motlagh. All rights reserved.
+
+This notice applies to original material in this repository, including the 34 original category images in `assets/image/category-rome/` and original repository files, except where a file is expressly identified below as upstream data or third-party material.
+
+The category WebP images were created by Pooya Moradi Motlagh for **via discover**. They are publicly hosted solely for app/CDN delivery. No license or permission is granted for third-party scraping, hotlinking, copying, redistribution, commercial reuse, or other use without explicit prior written permission from the copyright holder.
+
+## Excluded material — separate terms apply
+
+**Overture-derived data:** `assets/data/rome/overture-rome.v1.json` and `assets/data/rome/overture-rome.v2.json` are derived from Overture Maps Foundation data and filtered/transformed for via discover. They are governed by applicable upstream data licenses, not by this proprietary notice. Overture Places commonly uses CDLA-Permissive-2.0, while some upstream contributor data may carry different terms, including Foursquare Apache-2.0 and AllThePlaces CC0-1.0. The applicable source and license may vary by feature. The JSON currently does not record feature-level contributor/license metadata, and the source release is undocumented; verify the exact upstream extract and applicable terms before redistribution. Preserve any required notices and attribution. Official references are listed in `licenses/`.
+
+**Flag SVGs:** `assets/image/flag/cn.svg`, `de.svg`, `es.svg`, `fr.svg`, `gb.svg`, `it.svg`, `jp.svg`, and `ru.svg` are publicly available third-party assets. Their exact origin and license have not yet been verified. They are not claimed as original work or owned by the repository author; verify and follow the actual upstream license before reuse.
+
+This notice does not grant rights to any excluded upstream or third-party material and does not limit rights granted by the applicable upstream licenses. No warranty is provided for the original material, to the extent permitted by law.
