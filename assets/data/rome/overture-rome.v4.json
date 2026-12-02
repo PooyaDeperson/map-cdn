@@ -1,0 +1,27 @@
+[
+  {
+    "external_id": "overture:b40eccff-5b28-4bee-93fa-2c202141d084",
+    "source": "overture",
+    "name": "",
+    "slug": "",
+    "area": "",
+    "neighborhood": "",
+    "category": "",
+    "interest": "",
+    "description": "",
+    "image_url": null,
+    "latitude": 41.898599698996,
+    "longitude": 12.486986517906,
+    "visit_minutes": 45,
+    "tags": [
+      "",
+      ""
+    ],
+    "official_url": null,
+    "highlight": null,
+    "practical_note": null,
+    "sight_type": "place",
+    "shape_geojson": null,
+    "translations": {}
+  }
+]
