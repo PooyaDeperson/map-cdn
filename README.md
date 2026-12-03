@@ -7,6 +7,7 @@ This public repository serves static assets for **via discover** through GitHub 
 | Path | Contents | Rights and provenance |
 | --- | --- | --- |
 | `assets/data/rome/osm-rome.v1.json` | Rome place data derived from OpenStreetMap | © OpenStreetMap contributors; available under the Open Database License (ODbL). See [OpenStreetMap data](#openstreetmap-data). |
+| `assets/data/rome/hospitality/osm-rome-hospitality.v1.json` | Named Rome-area lodging records derived from OpenStreetMap | © OpenStreetMap contributors; available under the ODbL. Source and extraction details are in the adjacent metadata file. |
 | `assets/data/rome/overture-rome.v1.json` | Curated/filtered Rome place data derived from Overture Maps Foundation | Governed by applicable upstream data terms, not the proprietary asset terms. See [Overture data](#overture-maps-data) and [license references](licenses/README.md). |
 | `assets/data/rome/overture-rome.v2.json` | Curated/filtered Rome place data derived from Overture Maps Foundation | Same upstream-license caveat as v1; feature-level contributor/license provenance is not embedded in these files. |
 | `assets/data/rome/overture-rome.v3.json` | More strictly curated Rome attractions, deduplicated against the SQL reference supplied for that revision | Same upstream-license caveat as v1; v1, v2, and the supplied SQL source were left unchanged. |
@@ -22,7 +23,9 @@ This public repository serves static assets for **via discover** through GitHub 
 
 [`osm-rome.v1.json`](assets/data/rome/osm-rome.v1.json) contains data derived from OpenStreetMap. **© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)**. The data is available under the [Open Data Commons Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); it is not subject to the proprietary terms for original repository assets.
 
-When using or redistributing this data, credit OpenStreetMap and its contributors and make clear that the data is available under the ODbL. Distributing a modified or derived database may trigger the ODbL's share-alike and other obligations. Follow the [OSMF attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) for the way the data is used, and review the license for the full conditions. The source extract and download date are not documented in the dataset.
+When using or redistributing this data, credit OpenStreetMap and its contributors and make clear that the data is available under the ODbL. Distributing a modified or derived database may trigger the ODbL's share-alike and other obligations. Follow the [OSMF attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) for the way the data is used, and review the license for the full conditions. The source extract and download date are not documented in the original attractions dataset.
+
+The lodging dataset can be regenerated with `node scripts/extract-osm-rome-hospitality.mjs`. It requires Python with `osmium` and `shapely` installed, and accepts `--pbf PATH`, `--output PATH`, and `--overpass URL`. Without a local PBF it queries Overpass. Neighborhoods use the attractions extractor's polygon rules where available, then fall back to the nearest mean coordinate of attractions in each existing neighborhood; those approximate fallback centers are not official boundaries.
 
 ## Overture Maps data
 
