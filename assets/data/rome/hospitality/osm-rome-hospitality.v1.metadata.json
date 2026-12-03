@@ -1,0 +1,17 @@
+{
+  "source": "Geofabrik Central Italy PBF",
+  "osm_base_timestamp": "2026-12-01T21:21:55Z",
+  "copyright": "© OpenStreetMap contributors",
+  "attribution_url": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "bbox": [
+    12.2,
+    41.6,
+    12.9,
+    42.15
+  ],
+  "neighborhood_method": "Attractions extractor polygon containment with quarter priority; fallback to nearest mean coordinate of existing attractions for each of its 106 neighborhood labels.",
+  "fallback_count": 223,
+  "overpass_query": null
+}
