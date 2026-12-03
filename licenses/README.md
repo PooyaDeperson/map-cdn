@@ -1,6 +1,17 @@
 # Upstream license references and attribution checklist
 
-These references help identify applicable upstream terms; they do not establish which contributor supplied an individual feature in the repository's Overture-derived JSON. The exact Overture release/extract used here has not been recorded, and its original per-feature provenance must be consulted before making feature-specific claims.
+These references help identify applicable upstream terms; they do not establish which contributor supplied an individual feature in the repository's Overture-derived JSON. Version 4 records the release and provenance for its additions; the earlier records do not preserve feature-level provenance.
+
+## OpenStreetMap
+
+File: [`assets/data/rome/osm-rome.v1.json`](../assets/data/rome/osm-rome.v1.json).
+
+**© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).** OpenStreetMap data is available under the [Open Data Commons Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This dataset is excluded from the proprietary rights notice for original repository assets.
+
+- Credit OpenStreetMap and its contributors and identify the ODbL when using or distributing the data.
+- Follow the [OSMF attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) for the relevant medium; applications displaying this data must provide appropriate visible attribution.
+- Review the ODbL's conditions, including share-alike obligations when distributing a derived database. The [OSM copyright page](https://www.openstreetmap.org/copyright) provides further guidance.
+- Record the extract source and download date if known; they are not documented in the dataset.
 
 ## Overture Maps
 
@@ -18,7 +29,7 @@ These references help identify applicable upstream terms; they do not establish 
 - [ ] Preserve required notices/attribution for any Apache-2.0 material; review the upstream license conditions before redistribution.
 - [ ] Re-check license terms when regenerating the datasets from a different Overture release.
 
-No claim is made here that all records in either JSON file carry one identical license. Overture's dataset-level terms do not eliminate the need to inspect upstream component metadata.
+No claim is made here that all records in the Overture JSON files carry one identical license. Overture's dataset-level terms do not eliminate the need to inspect upstream component metadata.
 
 ## Flag SVG source verification
 

@@ -6,6 +6,7 @@ This public repository serves static assets for **via discover** through GitHub 
 
 | Path | Contents | Rights and provenance |
 | --- | --- | --- |
+| `assets/data/rome/osm-rome.v1.json` | Rome place data derived from OpenStreetMap | © OpenStreetMap contributors; available under the Open Database License (ODbL). See [OpenStreetMap data](#openstreetmap-data). |
 | `assets/data/rome/overture-rome.v1.json` | Curated/filtered Rome place data derived from Overture Maps Foundation | Governed by applicable upstream data terms, not the proprietary asset terms. See [Overture data](#overture-maps-data) and [license references](licenses/README.md). |
 | `assets/data/rome/overture-rome.v2.json` | Curated/filtered Rome place data derived from Overture Maps Foundation | Same upstream-license caveat as v1; feature-level contributor/license provenance is not embedded in these files. |
 | `assets/data/rome/overture-rome.v3.json` | More strictly curated Rome attractions, deduplicated against the SQL reference supplied for that revision | Same upstream-license caveat as v1; v1, v2, and the supplied SQL source were left unchanged. |
@@ -16,6 +17,12 @@ This public repository serves static assets for **via discover** through GitHub 
 | `index.html` | Static asset index page | Original repository file, subject to the repository-specific terms in [`LICENSE`](LICENSE), except for third-party or upstream material. |
 | `LICENSE` | Rights statement and exceptions | Separates original/proprietary material from data and third-party assets. |
 | `licenses/` | Official upstream license references and attribution checklist | See [`licenses/README.md`](licenses/README.md). |
+
+## OpenStreetMap data
+
+[`osm-rome.v1.json`](assets/data/rome/osm-rome.v1.json) contains data derived from OpenStreetMap. **© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)**. The data is available under the [Open Data Commons Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); it is not subject to the proprietary terms for original repository assets.
+
+When using or redistributing this data, credit OpenStreetMap and its contributors and make clear that the data is available under the ODbL. Distributing a modified or derived database may trigger the ODbL's share-alike and other obligations. Follow the [OSMF attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines) for the way the data is used, and review the license for the full conditions. The source extract and download date are not documented in the dataset.
 
 ## Overture Maps data
 
@@ -35,4 +42,4 @@ The eight SVGs in `assets/image/flag/` are publicly available third-party flag a
 
 ## License overview
 
-[`LICENSE`](LICENSE) applies to original repository material only, with explicit exceptions for Overture-derived data and third-party flag SVGs. It does not replace or override upstream licenses. See [`licenses/`](licenses/README.md) for official license texts/references.
+[`LICENSE`](LICENSE) applies to original repository material only, with explicit exceptions for OpenStreetMap- and Overture-derived data and third-party flag SVGs. It does not replace or override upstream licenses. See [`licenses/`](licenses/README.md) for official license texts/references.
